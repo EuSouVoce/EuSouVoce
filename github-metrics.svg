@@ -33,15 +33,15 @@
                                     <rect class="day" x="0" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                     <rect class="day" x="90" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                 </g>
@@ -299,7 +299,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="M10.896 2H8.75V.75a.75.75 0 00-1.5 0V2H5.104a.25.25 0 00-.177.427l2.896 2.896a.25.25 0 00.354 0l2.896-2.896A.25.25 0 0010.896 2zM8.75 15.25a.75.75 0 01-1.5 0V14H5.104a.25.25 0 01-.177-.427l2.896-2.896a.25.25 0 01.354 0l2.896 2.896a.25.25 0 01-.177.427H8.75v1.25zm-6.5-6.5a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM6 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 016 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM12 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 0112 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5z"/>
                             </svg>
-                            Average per day at ~14.63
+                            Average per day at ~14.59
                         </div>
                     </section>
                 </div>
@@ -2264,6 +2264,11 @@
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
+                            <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
                         </g>
                     </g>
                 </svg>
@@ -2321,7 +2326,7 @@
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAQABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABwUG/8QAJxAAAQMDAwIHAQAAAAAAAAAAAQMEEQISIQAFBjGRBxMUQmJxobH/xAAUAQEAAAAAAAAAAAAAAAAAAAAE/8QAGREAAgMBAAAAAAAAAAAAAAAAAQIAAxES/9oADAMBAAIRAxEAPwDR71zFlS0dooLj1dKRUFtQvTgYPeMfkTqBxTxIO7NXA3ItkV0gK7kxFFvSSSes/wB0ObXvDZLfElXyyzxpde69mYjAk/DtpHYtOPuHjd8i2CgIUFLXzM1C8zImcATGcfQ0WxOBsVW5c5P/2Q==" width="16" height="16" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAQABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABgME/8QAJRAAAQMDAwQDAQAAAAAAAAAAAQIDBAUGEQASIQcTMUEVIlFh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAXEQADAQAAAAAAAAAAAAAAAAAAAQMR/9oADAMBAAIRAxEAPwCHT7pNAl3ffNDqEmJIEQCOHUHeWkOErBGRwsbBn8wRznWywLIdtXq/Z7Z7QmNsykS9g+jiUtHY6D/UuAesFJ88nS+fS1Uy9KtdNpOMpqM9Q7sSQpTaXkhIyULwcLJBOCCCMeNNKPWKZVDTqjMYb+Xjp37vbZKCCkHjIGSNJ1KvT//Z" width="16" height="16" alt="" />
                         <img class="avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAACXBIWXMAAAsTAAALEwEAmpwYAAAB8ElEQVR4nGP4jw18/vTxzauX9+/cwpRiQOO/evGsvigr3s8t0supvijn0f27+DR8//atpTS3KdZ3fXXakoLYDHfrvqZafBq2rV2+uCzh6uy6N8smvl81+eGCtgV5MVcvnMWpYVFr8ZlZdY9XTvy4ds6XzfM/b57zaEnnpjmTcWn4u7C5YHNH8YH+mqdLJrxbP/vSvN7L8/q3z+jFqWF+U+7qptzVtblHmgvuTmtaW513anLDzlk4Nfzf1Ftxfmrt3Zmtl3trX87pebdiyvPFvSemdeDUcHBGy7OVEx7Pbl+WHrW9KP3d0knfdi2/uwCnH/4fXdRzaVbDtpr0i42ldzvr9jXmv9224OaKWTg1HF4zb3lTzqH2/HM9pXen15+bUHt6RtvVrWtwanj68G57QdykkuSD/XXHJjWvbq1Y3VHz/OF9nBr+//87r62sozhlQlXhnJaq1T31O6f3/P//F4uGv3/+HD50ODEuYXFTzrreyg0TGg7P67+6Yuat+d25sZHTp8149PAhVMODB/dnzZxtb+ekIK8iK6PUlBV9dtmE6+tmP9+/5svh9Wfn9+ho6qmoaCkpqocEhS1csIhBXV1bTlZZVlZJTlZJQV7V2szy9PKJn46s/3F2x7ujG4I93JWVNVVUNJWVNWVllJSUNAEwQEzGxzT5AwAAAABJRU5ErkJggg==" width="16" height="16" alt="" />
-                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAQABADASIAAhEBAxEB/8QAFAABAAAAAAAAAAAAAAAAAAAAB//EACUQAAEEAQMCBwAAAAAAAAAAAAECAwQFERIhMQBRBiJBQmFigf/EABQBAQAAAAAAAAAAAAAAAAAAAAP/xAAaEQEAAwADAAAAAAAAAAAAAAABAAIDBBIh/9oADAMBAAIRAxEAPwBOv7izaStVfHgpbCCdTzoUrI+oIHb1PRXI8b2TF22piwmIYdzkTYwSgJyU5GdgdQxzjHPSc7CpJMtiLfLjOPgBQaWdYbzj3Hyg/I3yOh2xqGqq7ltPrTIipc0BISNkjhYO4Ku2QRz+Lbds+MPHjhR7E//Z" width="16" height="16" alt="" />
+                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAQABADASIAAhEBAxEB/8QAFAABAAAAAAAAAAAAAAAAAAAAB//EACAQAQABBQEBAAMBAAAAAAAAAAECAwQFESESAAYxQVH/xAAUAQEAAAAAAAAAAAAAAAAAAAAD/8QAGhEAAgIDAAAAAAAAAAAAAAAAAQIAAwQREv/aAAwDAQACEQMRAD8ATs/mclSjNx9vYxp+V9VqpKWwXgIOuf1+K7n83ydDNQaGQvIUKosi9t4xgR2xE2ai+jW961+/k2tZYS5u6FrnpW1SuBIpTl7Kbzb6TQn+ndnPh7I4ilis5d0q843NrCowIkQSI7jMXYpxFE687xWvLHSmFTjgIehP/9k=" width="16" height="16" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAQABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABgQF/8QAJBAAAgEDAwUAAwAAAAAAAAAAAQMCBBEhBQYSAAciMUEUcaH/xAAVAQEBAAAAAAAAAAAAAAAAAAAAA//EABkRAQACAwAAAAAAAAAAAAAAAAEAAgMRMf/aAAwDAQACEQMRAD8AjYtNJsui1h9VT0U5MiHMqlFkfI8SALjObj5jNh0o7r6npG29vrVV/irqYxi2KIrIaRcRsPC18+ibYOesDurHRZ9qhp9EplLCjeliGTXwQ0j3A3F/p/n66Z0u99L3aiC2UdDPX2UsAzjCJYhZN7k5IBwQL45ffZSY1yOx5P/Z" width="16" height="16" alt="" />
                         <img class="avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsTAAALEwEAmpwYAAACnklEQVR4nGOwdPBiMLd1h2MzGzcMbG4DlbdzZ7CwQ6h1cAtiYNAztmbQ1jeHY009UwYtPVMGTV1TBjUtQwl1HWM+LT0zBhDW1kfG5mBDGJAN0NI3A2lklDPXyhaPUr8nl6Hx3y1b55ePj2GDrqGxlBZUsxamAWZwAyTt1ObIlej+r1/k9P/9s8T//7+kg/H7p4l/p/S77dDUM+GBWYjhAkVtzbCsPqv/l86EwTWC8INr0f9nTnT6//9z2n83d9MgkEUgDAofBpABIP/p6hr46wap3j+1L+L/kd2B/3dv9vv//nHy/5NbMv4fmN3w7/vRZf9Xzwr7Y2ZiGqqpa8oBN0DH0JJBQ8eEIS82tLt6kvP/J3t7/z/fNfP/1illf59sm/l3Y3/ln98nVvz/e2rV/yfHq/8v6k69rKdvogM3QFvfgkFd25jFMdLy7sPT+f+f75kCVrx3RsOfG2sn/T84u/nvtdUT/oLEXh3v+H9xS+l/dW1DMRQDZI00U8QyNf/vXBP89+uRJWADDs9p/r++u/T/lgmV/2+unQQWe3dw1v+WapfzKGGgrW/BoKSna6WsqafSWeV/CaTwwrKe/zfXTvz/+dDi/18OL/m/dULl398nV4IN8Xa2aYWlC7gBGjomYNxdlLoepGhGZdp/mAYQvrFm4v8T89vA3vB3dw0HJTIQNrV2ZWDQNrBg0NCFGNBXmrHwx7Fl/3dOqYFrhuGDs5rAtJ+7ayiqAfoIF0ysyFr57cjS/7fWTcYw4NrqCWA60MMtEmyhrgmDiZULkgHaxgypYQF1K7vKD22cUHN257SG6wdntz7cN7P5zrbJdZfW9lSeWNJWss/eysYepBaETSydUV2AFUMVY8MmFs6YuVFLD4LBfDjbAis2s3ZjAABG2o/j9eY5aAAAAABJRU5ErkJggg==" width="16" height="16" alt="" />
                         <img class="avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAACXBIWXMAAAsTAAALEwEAmpwYAAAA9ElEQVR4nM2RsW3DMBBFNYCsNaKOPTvixCBp2JAdR5CoSpqFBBLDCeCkIKhBDNaegAh5YwSwhCSVjXT+3eHwPu7/q8g/Vd0/wBhbluXrohBC13XXACFESsk593yRcy7nDADrVmtNKf0FpJSllHmeH54e68/97vjacrDWeu8JIcYYROScb4BSChHHcSSE1B/76nyqzqfdmwOAGGPf94gopdxOklIi4jAMMUYAqI8vK9Ac7I+3UmrLwDlHRGMMIcR7b61tOTTvrjnYFtg0TaWU1XsDKKVa63UAgJzz39ApJSHEtVq7rgshrLUuy8IYu/GHm7pD4Bvne9v28uL2HwAAAABJRU5ErkJggg==" width="16" height="16" alt="" />
@@ -2352,7 +2357,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 24 Dec 2026, 01:35:03 (timezone America/Sao_Paulo) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 25 Dec 2026, 01:15:07 (timezone America/Sao_Paulo) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
